@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/pp1.jpg" type="image/png">
+    <title>Random Wallpaper Generator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Random Wallpaper Generator</h1>
+            <p class="subtitle">Temukan wallpaper indah secara acak dan unduh favorit Anda</p>
+        </header>
+
+        <main class="main-content">
+            <div class="wallpaper-card">
+                <div id="loading" class="loading hidden">
+                    <div class="spinner"></div>
+                    <p>Memuat wallpaper...</p>
+                </div>
+
+                <div id="error" class="error-message hidden">
+                    <p>❌ Gagal memuat wallpaper. Silakan coba lagi.</p>
+                </div>
+
+                <div id="wallpaper-container" class="wallpaper-container hidden">
+                    <img id="wallpaper-image" src="" alt="Random Wallpaper" class="wallpaper-image">
+                    <div class="wallpaper-info">
+                        <p id="photographer-credit" class="credit"></p>
+                        <p id="wallpaper-dimensions" class="dimensions"></p>
+                    </div>
+                </div>
+
+                <div id="placeholder" class="placeholder">
+                    <div class="placeholder-icon">🖼️</div>
+                    <p>Klik tombol di bawah untuk mendapatkan wallpaper acak</p>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="random-btn" class="btn btn-primary">
+                    🎲 Wallpaper Acak
+                </button>
+                <button id="download-btn" class="btn btn-secondary hidden">
+                    ⬇️ Unduh Wallpaper
+                </button>
+            </div>
+
+            <div class="info-section">
+                <h3>📌 Cara Menggunakan:</h3>
+                <ol>
+                    <li>Klik tombol "Wallpaper Acak" untuk mendapatkan wallpaper baru</li>
+                    <li>Lihat preview wallpaper yang muncul</li>
+                    <li>Klik "Unduh Wallpaper" untuk menyimpan ke perangkat Anda</li>
+                    <li>Ulangi untuk mendapatkan wallpaper lainnya!</li>
+                </ol>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Powered by <a href="https://picsum.photos" target="_blank" rel="noopener">Picsum Photos</a></p>
+        </footer>
+    </div>
+
+    <div class="watermark">by JiwanDev</div>
+
+    <script type="module" src="./script.js"></script>
+</body>
+
+</html>
